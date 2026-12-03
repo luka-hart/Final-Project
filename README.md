@@ -1,4 +1,4 @@
-#The Rat King’s Revenge
+The Rat King’s Revenge
 
 Overview:
 
