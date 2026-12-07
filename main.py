@@ -8,7 +8,7 @@
 ################################################################
 
 """
-The Rat King’s Revenge is a memory game where the player attempts to navigate an invisible maze. 
+The Rat Kings Revenge is a memory game where the player attempts to navigate an invisible maze. 
 The game will be short because repetition is intended.
 """
 
@@ -23,8 +23,22 @@ forward = False
 ending = False
 
 #intro and instructions
-  #print monologue
+print("AHA")
+print("Ol' Boy Jickets has you now!")
+print("For five years (which is longer in rat years) I have been trapped in this laboratory and forced to do tricks.")
+print("but no longer!")
+print("Now you will do tricks for me.")
+print("Starting with...")
+print("DUN DUN DUN")
+print("A maze of my own invention.")
+print("A maze....THAT YOU CANNOT SEE WITH YOUR EYES")
+print("But one you can learn to see with your mind.")
+print("IF YOU DARE")
+print("*maniacal rat laughter*")
   #print instructions on what move you can make
+print("")
+print(" ______Instructions__________________________ ")
+print("In this maze you can only move forward (w), left(a), or right(d).")
 
 #player position function
   #if else tree setting options for player movement based on player location
