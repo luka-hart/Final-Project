@@ -17,7 +17,7 @@ playerLoc = "1B" #the current location of the player. 1D is starting position.
 playerMove = "blank" #the move the user inputs
 ending = False #whether or not the player has reached an ending
 win = False
-tryAgain = ""
+#tryAgain = ""
 #left = False #the validated option to move left (a)
 #right = False #the validated option to move right (d)
 #forward = False #the validated option to move forward (w)
@@ -39,7 +39,10 @@ print("*maniacal rat laughter*")
 
 #print instructions on what move you can make
 print("")
+print(".....")
 print("In this maze you can only move forward (w), left(a), or right(d). Your options will be displayed each turn.")
+print(".....")
+print("")
 
 def playerPosition (playerLoc):
   #if else tree setting options for player movement based on player location
@@ -52,24 +55,18 @@ def playerPosition (playerLoc):
     print("You may move: forward (w)")
   elif playerLoc == "4B":
     print("You may move: forward (w), left (a) or right (d)")
-  elif playerLoc == "4A": #lose ending
-    print("You fall down a very deep hole.")
-  elif playerLoc == "5B": 
-    print("You step on a lego, and everything goes black.")  
   elif playerLoc == "4C":
     print("You may move: forward (w).")
-  elif playerLoc == "4D": #win position
-    ending = True #win ending
-    print("You won! The rat king Jickets faints from shock. You don't know what to do with yourself now.")
-  #if player is in ending position, then set ending to True
+ 
+ #Example of what the playerPosition function would ideally be like below:   
+  """
+  def player position (playerLoc): 
+  if playerLoc == "1B":
+    forward = True #True false for movement options so they can be cross ref with player input
+    print ("You may move forward (w)")
+  """
 
-def changeLoc (playerLoc, playerMove):
-  if playerLoc == "1D" and playerMove == "W":
-    playerLoc = "2D"
-  elif playerLoc == "2D" and playerMove == "W":
-    playerLoc = "3D"  
-  elif playerLoc == "3D" and playerMove == "W":
-    playerLoc = "4D"  
+#def changeLoc (playerLoc, playerMove): cut, True/False variables not working properly
                        
 while ending == False: #if ending is false then do these things
   playerPosition(playerLoc) #get player position
@@ -91,9 +88,10 @@ while ending == False: #if ending is false then do these things
     else:
         invalid = False
         print(f"You entered {playerMove}.")
+        print("")
         
   #once valid move has been entered, use playerMove to get set playerLoc to new position
-   #if else tree setting options for player movement based on player location
+    #if else tree setting options for player movement based on player location
     #will print what options are available, and will validate movement options later on if time permits
     if playerLoc == "1B" and playerMove == "W":
       playerLoc = "2B"
@@ -131,6 +129,7 @@ while ending == False: #if ending is false then do these things
       
   playerMove = "blank" #set player move back to na
 
+
 """
 #give player opportunity to go again if they reached an ending but did not win
 def redo (playerLoc, ending, win):
@@ -154,6 +153,9 @@ def redo (playerLoc, ending, win):
         ending = False
         playerLoc = "1B"
   """
+ 
+ 
+ 
   
 """
 Revised Smaller Map: 
